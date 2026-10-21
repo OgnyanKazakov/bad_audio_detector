@@ -1,0 +1,17 @@
+services:
+  detector:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      MODEL_PATH: /app/models/current/detector.joblib
+      MODELS_DIR: /app/models
+      THRESHOLD_PATH: /app/models/current/threshold.json
+      GOOD_RECORDS_DIR: /data/records/good
+      BAD_RECORDS_DIR: /data/records/bad
+    volumes:
+      - ./models:/app/models
+      - ./data/records:/data/records
+    restart: unless-stopped

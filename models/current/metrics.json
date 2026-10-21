@@ -1,0 +1,146 @@
+{
+  "threshold": 0.1,
+  "n": 90,
+  "positives": 45,
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "roc_auc": 1.0,
+  "confusion_matrix": [
+    [
+      45,
+      0
+    ],
+    [
+      0,
+      45
+    ]
+  ],
+  "feature_count": 101,
+  "train_rows": 270,
+  "test_rows": 90,
+  "manifest": "/Users/ogi/Projects/bad_audio_detector/data/synthetic/manifest.csv",
+  "per_codec": {
+    "AMR-NB": {
+      "threshold": 0.1,
+      "n": 10,
+      "positives": 5,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          5
+        ]
+      ]
+    },
+    "G722": {
+      "threshold": 0.1,
+      "n": 20,
+      "positives": 10,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          10,
+          0
+        ],
+        [
+          0,
+          10
+        ]
+      ]
+    },
+    "MP3": {
+      "threshold": 0.1,
+      "n": 14,
+      "positives": 7,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          7
+        ]
+      ]
+    },
+    "OPUS": {
+      "threshold": 0.1,
+      "n": 12,
+      "positives": 6,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ]
+    },
+    "PCMA": {
+      "threshold": 0.1,
+      "n": 20,
+      "positives": 10,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          10,
+          0
+        ],
+        [
+          0,
+          10
+        ]
+      ]
+    },
+    "PCMU": {
+      "threshold": 0.1,
+      "n": 14,
+      "positives": 7,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          7
+        ]
+      ]
+    }
+  }
+}
